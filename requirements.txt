@@ -1,0 +1,12 @@
+geopandas
+lightgbm
+numpy
+openpyxl
+pandas
+pyshp
+python-dotenv
+rasterio
+requests
+schedule
+scikit-learn
+shapely
